@@ -18,12 +18,48 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 10px;
+  gap: 8px;
+}
+
+.categoryBadge {
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+/* カテゴリ別の色分け */
+.categoryBadge[data-category="Linux"] {
+  background: linear-gradient(135deg, #e65100 0%, #bf360c 100%);
+}
+
+.categoryBadge[data-category="Git"] {
+  background: linear-gradient(135deg, #f4511e 0%, #d84315 100%);
+}
+
+.categoryBadge[data-category="Docker"] {
+  background: linear-gradient(135deg, #0288d1 0%, #01579b 100%);
+}
+
+.categoryBadge[data-category="Python"] {
+  background: linear-gradient(135deg, #ffd600 0%, #ffab00 100%);
+  color: #1a1a2e;
+}
+
+.categoryBadge[data-category="Network"] {
+  background: linear-gradient(135deg, #7b1fa2 0%, #4a148c 100%);
 }
 
 .scenarioTitle {
   color: #4ec9b0;
   font-size: 1rem;
   font-weight: 600;
+  flex: 1;
 }
 
 .difficulty {

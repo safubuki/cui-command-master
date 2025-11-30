@@ -50,6 +50,12 @@ export function HintPanel() {
       {currentMiniScenario && (
         <div className={styles.scenarioHeader}>
           <div className={styles.scenarioTitleRow}>
+            <span 
+              className={styles.categoryBadge}
+              data-category={currentMiniScenario.category}
+            >
+              {currentMiniScenario.category}
+            </span>
             <span className={styles.scenarioTitle}>{currentMiniScenario.title}</span>
             <span className={styles.difficulty}>
               {getDifficultyStars(currentMiniScenario.difficulty)}
